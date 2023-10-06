@@ -1,2 +1,3 @@
 Welcome to the Assignment1 wiki!
-Submitted, waiting for Review
+
+1. Submitted on Oct 05, waiting for Review
